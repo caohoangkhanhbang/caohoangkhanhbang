@@ -7,15 +7,13 @@
 </div>
   
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Jaro&color=blue&size=60&center=true&vCenter=true&width=900&height=100&lines=Hi+there!+%F0%9F%91%8B;I'm+Cao+Hoàng+Khánh+Băng;I'm+Full+Stack+Developer;My+Hometown+is+Vĩnh+Long.+%F0%9F%98%84;Nice+to+Meet+You+!!!...)](https://github.com/caohoangkhanhbang)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Goldman&color=blue&size=55&center=true&vCenter=true&width=900&height=100&lines=Hi+there!+%F0%9F%91%8B;I'm+Cao+Hoàng+Khánh+Băng;I'm+Full+Stack+Developer;My+Hometown+is+Vĩnh+Long.+%F0%9F%98%84;Nice+to+Meet+You+!!!...)](https://github.com/caohoangkhanhbang)
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 <h2 align="left">OBJECTIVE</h2>
 <h5 align="justify">
-  I am a passionate software developer. I am always striving to learn new technologies to support the development, maintenance,
-and expansion of my software applications, ensuring optimal performance. I aim for a team leader position in the next few years,
-eventually becoming a project manager. I value accountability to my team and the company, and I strive for mutual growth.
+ I am a dedicated software developer committed to continuous learning and building scalable, high-performance applications. With a strong sense of ownership and problem-solving mindset, I focus on writing clean, maintainable code and delivering impactful software solutions that drive business growth.
 </h5>
 <br/>
 <h2 align="center">🛠 Technologies and Tools 🛠</h2>
@@ -51,17 +49,17 @@ eventually becoming a project manager. I value accountability to my team and the
 
 <h2 align="left">EDUCATION</h2>
 <p align="left">Ho Chi Minh City University of Industry and Trade - HUIT</p>
-<p align="right">23/09/2021- 16/01/2025</p>
+<!-- <p align="right">23/09/2021- 16/01/2025</p>
 <b><strong>1. Bachelor of Software Engineering</strong></b>
 <ul>
   <li>Specialized in Software Engineering.</li>
   <li>Completed coursework includes Data Structures and Algorithms, Web Development, Database Management, and Arti cial
 Intelligence.</li>
   <li>GPA: 3.39/4.00</li>
-</ul>
+</ul> -->
 <h2></h2>
 <p align="right">26/06/2025- Present</p>
-  <b><strong>2. Master of Science in Information Technology (Applied Orientation)</strong></b>
+  <b><strong>Master of Science in Information Technology</strong></b>
   <br><b>Key Coursework:</b>
 <ul>
   <li>Advanced Software Engineering</li>
@@ -111,23 +109,40 @@ Intelligence.</li>
 
 <h2 align="left">SKILLS</h2>
 <h5 align="justify">
-<p align="left">Front-end</p>
+  <p align="left"><strong>Front-end</strong></p>
 <ul>
- <li>Programming languages: HTML/CSS, JavaScript, dart, .Net core MVC .</li>
- <li>Framework: BootStrap 4, Angular, Nextjs, utter.</li>
+  <li>Programming languages: HTML5/CSS3, JavaScript, TypeScript.</li>
+  <li>Frameworks &amp; Libraries: Angular, Next.js, Bootstrap.</li>
 </ul>
-<p align="left">Back-end</p>
-  <ul>
-<li>Programming languages: C#, Java, JavaScript, C/C++, dart.</li>
-<li>Framework: ASP.NET Core, ASP.NET MVC, Blazor, .NET Framework (Windows Forms), Entity
-framework, Java Swing, Node.js.</li>
- <li>Technical skills:</li>
- <li>Object Oriented Programming (OOP).</li>
- <li>Entity Framework and LINQ.</li>
- <li>Using the MVC model with a RESTful API.</li>
- <li>Good use of GIT (Github) for source code management.</li>
- <li>Database: SQL Server, Oracle, MongoDB, Neo4j, Cassandra.</li>
- <li>Mobile Development: Flutter ,Android development with Android Studio and Visual studio code.</li>
+
+<p align="left"><strong>Back-end</strong></p>
+<ul>
+  <li>Programming languages: C#, Java, JavaScript, C/C++.</li>
+  <li>Frameworks &amp; Technologies: ASP.NET Core, ASP.NET MVC, Blazor, Entity Framework Core, LINQ, Node.js.</li>
+</ul>
+
+<p align="left"><strong>Mobile Development</strong></p>
+<ul>
+  <li>Programming languages: Dart.</li>
+  <li>Frameworks &amp; Tools: Flutter, Android Studio, Visual Studio Code.</li>
+</ul>
+
+<p align="left"><strong>Desktop Development</strong></p>
+<ul>
+  <li>Frameworks: .NET Framework, Java Swing.</li>
+</ul>
+
+<p align="left"><strong>Databases</strong></p>
+<ul>
+  <li>Relational (SQL): SQL Server, Oracle.</li>
+  <li>NoSQL &amp; Graph: MongoDB, Neo4j, Cassandra.</li>
+</ul>
+
+<p align="left"><strong>Technical Skills &amp; Tools</strong></p>
+<ul>
+  <li>Object-Oriented Programming.</li>
+  <li>RESTful API Design &amp; MVC Architecture.</li>
+  <li>Source Code Management: Git.</li>
 </ul>
 </h5>
 
@@ -140,6 +155,8 @@ framework, Java Swing, Node.js.</li>
 <li>Studying Buddhist teachings.</li>
 </ul>
 </h5>
+
+<h6 align="right">website: <a href="https://caohoangkhanhbang.is-a.dev" target="_blank">https://caohoangkhanhbang.is-a.dev</a></h6>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ffd6,25:ffff00,50:0046ff,100:00ff8b&height=120&section=footer" width="100%" alt="footer" />
